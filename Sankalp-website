@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sankalp Se Saksham Foundation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fefbf8;
+      color: #333;
+    }
+    header {
+      background-color: #ff6b00;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #e65c00;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=1500&q=80') center/cover;
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: auto;
+    }
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+    footer {
+      background: #ff6b00;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sankalp Se Saksham Foundation</h1>
+    <p>Empowering lives through hope and action</p>
+  </header>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About Us</a>
+    <a href="#">Programs</a>
+    <a href="#">Get Involved</a>
+    <a href="#">Contact</a>
+  </nav>
+  <div class="hero">
+    <h1>Together We Rise</h1>
+    <p>Join our mission to create opportunities, empower communities, and inspire change.</p>
+  </div>
+  <section>
+    <h2>About Us</h2>
+    <p>We are a non-profit working to uplift underprivileged sections of society through education, skill development, and healthcare initiatives.</p>
+  </section>
+  <section>
+    <h2>Our Programs</h2>
+    <p>From literacy drives to livelihood training and health camps—we take action where it's needed most.</p>
+  </section>
+  <section>
+    <h2>Get Involved</h2>
+    <p>Be a part of the change—volunteer, donate, or collaborate with us to make a lasting impact.</p>
+  </section>
+  <section>
+    <h2>Contact Us</h2>
+    <p>Email: info@sankalpsesaksham.org | Phone: +91 98765 43210</p>
+  </section>
+  <footer>
+    <p>&copy; 2025 Sankalp Se Saksham Foundation. All rights reserved.</p>
+  </footer>
+</body>
+</html>
